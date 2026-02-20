@@ -1,0 +1,15 @@
+Debug/
+Release/
+bin/
+obj/
+*.bak
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+.settings/
+.cache/
+
+.DS_Store
